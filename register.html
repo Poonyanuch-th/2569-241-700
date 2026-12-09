@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก - BUS | Office Membership</title>
+</head>
+<body>
+    <h1 style = "font-size:60px">BEUS</h1>
+    <p style = "font-size:20px">BEUS</p>
+    <p style = "font-size:20px">BEUS OFFICE FANCLUB</p>
+    <p style = "font-size:15px">BEUS MEMBERSHIP</p>
+
+    <h2 style = "font-size:20px">ลงทะเบียน ข้อมูลส่วนตัว</h2>
+
+    <fieldset>
+        <legend>ข้อมูลส่วนตัว</legend>
+        <p>
+            <label for = "username">ชื่อ*</label><br>
+            <input type = "text" id = "username" name = "username" 
+                     required minlength="4" maxlength="20"
+                     pattern="[a-zA-Z0-9_]+"
+                     title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
+        </p>
+
+        <p>
+            <label for ="surname">นามกสุล*</label><br>
+            <input type = "text" id = "surname" name = "surname" 
+                     required minlength = "4" maxlength = "20"
+                     pattern = "[a-zA-Z]">
+        </p>
+
+        <p>
+            <label for = "email">อีเมล*</label><br>
+            <input type = "text" id = "email" name = "email"
+                     required autocomplete="email">
+        </p>
+
+        <p>
+            <label for = "phone">เบอร์โทรศัพท์มือถือ*</label><br>
+            <select>
+                <option>+66</option>
+                <option>+1</option>
+                <option>+81</option>
+                <option>+82</option>
+                <option>+86</option>
+            </select>
+            <input type = "tel" id = "phone" name = "phone" 
+                     pattern="0[0-9]{9}"
+                     title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0">
+        </p>
+        <p>การสมัครสมาชิก BEUS Membership จะต้องใช้ชื่อ-นามสกุล ที่ตรงตามบัตรประชาชนหรือพาสปอร์ต ทั้งภาษาไทยและภาษาอังกฤษเท่านั้น</p>
+
+        <h2 style = "font-size:30px">Thai National</h2>
+
+        <p>
+            <label for = "peopleid">เลขบัตรประชาชน*</label><br>
+            <input type = "text" id = "peopleid" name = "peopleid"
+                     pattern="0[0-9]{13}"
+                     title="ตัวเลข 13 หลัก ">
+        </p>
+
+        <p>
+            <label for = "birthday">วันเกิด</label><br>
+            <input type = "date" id = "birthday" name=""birthday
+                     min="1900-01-01" max="2026-12-31">
+        </p>
+
+        <p>
+            <label for = "gender">เพศ</label><br>
+            <select id = "gender" name = "gender" required>
+                <option value = "male">ชาย</option>
+                <option value = "female">หญิง</option>
+                <option value = "non-binary">นอน-ไบนารี</option>
+                <option value = "transgende">ทรานส์เจนเดอร์</option>
+                <option value = "other">โปรดระบุ</option>
+            </select>
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>ที่อยู่</legend>
+
+        <p>
+            <label for = "address">ที่อยู่*</label><br>
+            <input type = "text" id = "address" name = "address">
+        </p>
+
+        <p>
+            <label for = "province">จังหวัด*</label><br>
+            <select id = "province" name = "province" required>
+                <option>กรุงเทพมหานคร</option>
+                <option>นนทบุรี</option>
+                <option>นครปฐม</option>
+                <option>สระบุรี</option>
+                <option>ราชบุรี</option>
+            </select>
+        </p>
+
+        <p>
+            <label for = "code">รหัสไปรษณีย์*</label><br>
+            <select id = "code" name = "code" required>
+                <option>10010</option>
+                <option>11000</option>
+                <option>73140</option>
+                <option>18000</option>
+                <option>70110</option>
+            </select>
+        </p>
+
+        <p>
+            <label for = "country">เขต*</label><br>
+            <select id = "country" name = "country" required>
+                <option>เขตหลักสี่</option>
+                <option>เมืองนนทบุรี</option>
+                <option>กำแพงแสน</option>
+                <option>เมืองสระบุรี</option>
+                <option>บ้านโป่ง</option>
+            </select>
+        </p>
+
+        <p>
+            <label for = "zone">แขวง*</label><br>
+            <select id = "zone" name = "zone" required>
+                <option>ศูนย์ไปรษณีย์หลักสี่</option>
+                <option>ส่วนใหญ่</option>
+                <option>กำแพงแสน</option>
+                <option>ปากเพรียว</option>
+                <option>บ้านโป่ง</option>
+            </select>
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <label for = "password">รหัสผ่าน*</label><br>
+        <input type = "password" id = "password" name = "password"
+                 required minlength="8" autocomplete="new-password">
+                 <p>✓ ห้ามมีอักขระพิเศษและสัญลักษณ์</p>
+                 <p>✓มีความยาว 8 ตัวอักษรขึ้นไป</p>
+                 <p>✓ มีตัวอักษรพิมพ์เล็ก (a-z) อย่างน้อย 1 ตัว</p>
+                 <p>✓ มีตัวอักษณพิมพ์ใหญ่ (A-Z) อย่างน้อย 1 ตัว</p>
+                 <p>✓ มีตัวเลข (0-9) อย่างน้อย 1 ตัว</p>
+        
+        <p>
+            <Label for = "confirm">ยืนยันรหัสผ่าน*</Label><br>
+            <input type = "password" id = "confirm" name = "confirm"> 
+        </p>
+
+        <p>
+            <input type = "checkbox" id = "accept">
+            <label for = "accept">ยอมรับเงื่อนไขการใช้งาน</label>
+        </p>
+
+        <p>
+            <button type = "submit">ลงทะเบียน</button>
+        </p>
+    </fieldset>
+
+</body>
+</html>
